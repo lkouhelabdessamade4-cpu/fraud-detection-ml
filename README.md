@@ -100,10 +100,7 @@ Projet.Détection de Fraude Bancaire
    L'application sera accessible depuis votre navigateur à l'adresse : `http://localhost:8501`.
 
 ## Résultats et Performances
-*(À compléter) : Détaillez ici brièvement le meilleur modèle trouvé et ses performances (ex: Le modèle Random Forest a obtenu le meilleur F1-score avec une excellente capacité à détecter les vraies fraudes).*
+L'évaluation des différents algorithmes a montré que le modèle **Random Forest** est le plus performant pour cette tâche. Il a obtenu un **F1-Score de 79.78%** et une **AUC de 98.43%**, démontrant une excellente capacité à identifier les transactions frauduleuses (Rappel de 76.84%) tout en maintenant une précision globale exceptionnelle (99.93%).
 
 ## Auteur(s)
-- **[Votre Nom]** - *[Votre Rôle / Formation]* - [Lien LinkedIn/GitHub]
-
-## Licence
-Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de détails.
+- **Lkouhel Abdessamad** - *(Data Science)*
