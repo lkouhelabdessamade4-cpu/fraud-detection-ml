@@ -1,0 +1,22 @@
+# Dossiers de données et modèles (fichiers trop lourds pour GitHub)
+data/
+models/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+env/
+venv/
+.env
+.venv
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Fichiers spécifiques au système d'exploitation
+.DS_Store
+Thumbs.db
